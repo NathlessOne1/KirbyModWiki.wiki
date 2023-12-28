@@ -12,3 +12,5 @@ He looks visually bulkier than the MK you see. That's because i decided to recyc
 - He has.. . 
 - He has. . .
 
+No photo yet
+
