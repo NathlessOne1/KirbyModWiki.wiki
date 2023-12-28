@@ -20,3 +20,5 @@ He can take the invincibility lollipop.
 He can be talked to by not having anything in your main hand and right-clicking him!
 
 With Requests, you can take his mask off! (you need to pester him)
+
+![Screenshot 2023-11-23 093939](https://github.com/NathlessOne1/KirbyModWiki/assets/155084895/ee96e908-f123-4d40-8f32-06105e836b26)
