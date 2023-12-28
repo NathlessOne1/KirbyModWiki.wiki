@@ -1,1 +1,0 @@
-This section covers the basics, such as Kirby, Meta Knight, and a couple other sections!
