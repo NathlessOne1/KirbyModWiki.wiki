@@ -19,4 +19,4 @@ He can take the invincibility lollipop.
 
 He can be talked to by not having anything in your main hand and right-clicking him!
 
-With Requests, you can take his mask off! (you need to be pestering him)
+With Requests, you can take his mask off! (you need to pester him)
