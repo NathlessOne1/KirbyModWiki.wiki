@@ -17,3 +17,5 @@ Also, if you can craft a Miracle Fruit, upon giving it to kirby, he will transfo
 Kirby can also recipe an Invincibility Candy, which makes him super powered for a duration of 30 seconds.
 
 A Maxim Tomato can be used on Kirby to revitalize his HP.
+
+![Screenshot 2023-11-09 154340](https://github.com/NathlessOne1/KirbyModWiki/assets/155084895/f9664a02-bf3d-4828-938e-d329d9f4e687)
